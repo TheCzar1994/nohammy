@@ -168,14 +168,6 @@
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/bardicInspiration.png"
   },
   {
-    "id": "batteries-included",
-    "name": "Batteries Included",
-    "role": "killer",
-    "character": "The Good Guy",
-    "description": "While within 16 metres of a completed Generator, you benefit from the following effect:\n\n• Grants a +5 % Haste Status Effect.\n• This effect lingers for 1/3/5 second(s).",
-    "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/batteriesIncluded.png"
-  },
-  {
     "id": "beast-of-prey",
     "name": "Beast of Prey",
     "role": "killer",
@@ -188,7 +180,7 @@
     "name": "Best Gift Ever",
     "role": "survivor",
     "character": "Sienna Shaw",
-    "description": "Best Gift Ever starts the Trial with 4/5/6 Tokens:\nThe first time you drop an Item of each type, spend 1 Token to cause the dropped to be consumed by The Entity and benefit from an effect based on the Item:\n• Flashlights: pallet stunning the Killer causes them to be blinded for 2 seconds.\n\n• Fog Vials: fast-vaulting causes your Scratch Marks to disappear +50 % faster for 5 seconds.\n\n• Keys: you can rummage each Chest once.\n\n• Maps: you see auras that last for a duration for +1 second longer.\n\n• Med-Kits: healing a Survivor causes you to gain healing progress at 25 % speed.\n\n• Toolboxes: you see auras of the 3 closest Generators.",
+    "description": "Best Gift Ever starts the Trial with 4/5/6 Tokens:\nThe first time you drop an Item of each type, spend 1 Token to cause the dropped item to be consumed by The Entity, and benefit from an effect based on the Item for the remainder of the Trial:\n• Flashlights: Pallet-stunning the Killer also causes them to be blinded for 2 seconds.\n\n• Fog Vials: fast-vaulting causes your Scratch Marks to disappear +50 % faster for 5 seconds.\n\n• Keys: you can rummage each Chest+1 additional time.\n\n• Maps: you see any auras that last for a duration, for +1 second longer.\n\n• Med-Kits: healing a Survivor causes you to gain healing progress at 25 % speed.\n\n• Toolboxes: you see auras of the 3 Generators that are closest together.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/bestGiftEver.png"
   },
   {
@@ -388,7 +380,7 @@
     "name": "Buckle Up",
     "role": "survivor",
     "character": "Ash Williams",
-    "description": "Whenever you are healing a dying Survivor, Buckle Up activates:\nDuring the Healing action, you and the dying Survivor benefit from the following primary effect:\n• The Aura of the Killer is revealed to you both.\n\nAfter completing the Healing action, the other Survivor benefits from the following secondary effects for 3/4/5 seconds:\n\n• Suppresses the creation of their Scratch Marks.\n\n• Grants them a +50 % Haste Status Effect.\n\nBuckle Up does not cause the Exhausted Status Effect.",
+    "description": "Whenever you are healing a dying Survivor, Buckle Up activates:\nDuring the Healing action, you and the dying Survivor benefit from the following primary effect:\n• The Aura of the Killer is revealed to you both.\n\nAfter completing the Healing action, the other Survivor benefits from the following secondary effects for 3/4/5 seconds:\n\n• Suppresses the creation of their Scratch Marks.\n\n• Grants them a +50 % Haste Status Effect.\n\nThe aforementioned secondary effects also apply when you recover from the Dying State by yourself.\nBuckle Up does not cause the Exhausted Status Effect.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/buckleUp.png"
   },
   {
@@ -588,7 +580,7 @@
     "name": "Dark Sense",
     "role": "survivor",
     "character": "All",
-    "description": "Unlocks potential in your Aura-reading ability.\nDark Sense starts with and gains 1 Token whenever a Generator is completed. Dark Sense can hold up to 5 Tokens at once.\n• When the Killer gets within 24 metres of you, Dark Sense consumes 1 Token and activates for 13/14/15 seconds:\n• You see the Killer's aura.\n\n• You see auras of other Survivors.\n\n• You see the auras of Pallets and Windows within 32 metres.\n\nDark Sense deactivates after use.",
+    "description": "Unlocks potential in your Aura-reading ability.\nDark Sense starts with and gains 1 Token whenever a Generator is completed. Dark Sense can hold up to 5 Tokens at once.\n• When the Killer comes within 20 metres of you, Dark Sense consumes 1 Token and activates for 13/14/15 seconds:\n• You see the Killer's aura.\n\n• You see auras of other Survivors.\n\n• You see the auras of Pallets and Windows within 32 metres.\n\nDark Sense deactivates after use.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/darkSense.png"
   },
   {
@@ -944,14 +936,6 @@
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/friendlyCompetition.png"
   },
   {
-    "id": "friends-til-the-end",
-    "name": "Friends 'til the End",
-    "role": "killer",
-    "character": "The Good Guy",
-    "description": "When you hook any Survivors that is not the Obsession, the following effects apply to the Obsession:\n\n• Their Aura is revealed for 6/8/10 seconds.\n\n• They suffer from the Exposed Status Effect for 20 seconds.\n\nWhen you hook the Obsession, the following effects apply to a random Survivor:\n\n• Causes the Survivor to scream and reveal their location to the Killer.\n\n• They become the new Obsession.\n\nYou can only be obsessed with one Survivor at a time.",
-    "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/friendsTilTheEnd.png"
-  },
-  {
     "id": "fruits-of-your-labor",
     "name": "Fruits of Your Labor",
     "role": "survivor",
@@ -974,6 +958,14 @@
     "character": "The Ghost Face",
     "description": "After hooking the Obsession, you benefit from the following effects for 14/16/18 seconds:\n\n• Grants the Undetectable Status Effect.\n\n• Grants a +10 % Haste Status Effect.\n\nWhenever the Obsession is unhooked by another Survivor, the Obsession Status transfers to their Rescuer.\nYou can only be obsessed with one Survivor at a time.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/furtiveChase.png"
+  },
+  {
+    "id": "gaining-steam",
+    "name": "Gaining Steam",
+    "role": "killer",
+    "character": "All",
+    "description": "While within 16 metres of a completed Generator, you benefit from the following effect:\n• Grants a +5 % Haste Status Effect.\n• This effect lingers for 1/3/5 second(s).",
+    "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/gainingSteam.png"
   },
   {
     "id": "game-afoot",
@@ -1070,6 +1062,14 @@
     "character": "The Hag",
     "description": "Hex: Devour Hope lights a Hex Totem at the start of the Trial, cursing Survivors with its Hex Effects.\nWhenever a Survivor is unhooked at least 24 metres from your location, Hex: Devour Hope gains +1 Token, up to a maximum of 5 Tokens:\n\n• At 2 Tokens: 10 seconds after hooking a Survivor, you are granted a 3/4/5 % Haste Status Effect for 10 seconds.\n\n• At 3 Tokens: Afflicts all Survivors with the Exposed Status Effect.\n\n• At 5 Tokens: Unlocks the Kill ability, allowing you to kill dying Survivors by your own hands.\n\nThe Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/hexDevourHope.png"
+  },
+  {
+    "id": "hex-eye-for-an-eye",
+    "name": "Hex: Eye for an Eye",
+    "role": "killer",
+    "character": "All",
+    "description": "Anytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Eye for an Eye and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Eye for an Eye activates on a random Totem:\n• Blinds all Survivors who stun or blind you for 1.5 seconds.\n• This does not affect carried Survivors.\n\nThe Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.",
+    "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/hexEyeForAnEye.png"
   },
   {
     "id": "hex-face-the-darkness",
@@ -1182,14 +1182,6 @@
     "character": "All",
     "description": "If there is still a Dull Totem in the environment, Hex: Thrill of the Hunt lights a Hex Totem whenever you hook a Survivor for the first time, cursing them with its Hex Effects.\n\nFor each lit Hex Totem located in the environment, gain a token.\n\n• Hooking a Survivor causes all Totems to be blocked by the Entity by a stack-able 4/5/6 seconds per Token, up to a maximum of 20/25/30 seconds.\n\nHex: Thrill of the Hunt loses -1 Token whenever a Hex Totem is cleansed.\n\nThe Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/hexThrillOfTheHunt.png"
-  },
-  {
-    "id": "hex-two-can-play",
-    "name": "Hex: Two Can Play",
-    "role": "killer",
-    "character": "The Good Guy",
-    "description": "Anytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Two Can Play and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Two Can Play activates on a random Totem:\n\n• Blinds all Survivors who stun or blind you for 1.5 seconds.\n• This does not affect carried Survivors.\n\nThe Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.",
-    "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/hexTwoCanPlay.png"
   },
   {
     "id": "hex-under-your-thumb",
@@ -1656,6 +1648,14 @@
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/offTheRecord.png"
   },
   {
+    "id": "one-track-mind",
+    "name": "One-Track Mind",
+    "role": "killer",
+    "character": "All",
+    "description": "When you hook any Survivors that is not the Obsession, the following effects apply to the Obsession:\n• Their Aura is revealed for 6/8/10 seconds.\n\n• They suffer from the Exposed Status Effect for 20 seconds.\n\nWhen you hook the Obsession, the following effects apply to a random Survivor:\n\n• Causes the Survivor to scream and reveal their location to the Killer.\n\n• They become the new Obsession.\n\nYou can only be obsessed with one Survivor at a time.",
+    "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/oneTrackMind.png"
+  },
+  {
     "id": "one-two-three-four",
     "name": "One-Two-Three-Four!",
     "role": "survivor",
@@ -2084,7 +2084,7 @@
     "name": "Shared Trauma",
     "role": "survivor",
     "character": "Sienna Shaw",
-    "description": "Taking a protection hit causes you and all Survivors within 12 metres to recover from Exhausted while running for 30/35/40 seconds.\nYou also see auras of Survivors suffering from Exhausted within 32 metres.",
+    "description": "Taking a protection hit causes you and all Survivors within 12 metres to recover from Exhausted Status Effect while running for 30/35/40 seconds.\nYou also see auras of Survivors suffering from Exhausted Status Effect within 32 metres.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/sharedTrauma.png"
   },
   {
