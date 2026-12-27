@@ -24,6 +24,9 @@ export type SiteConfig = {
 	tagline?: string;
 	kicker?: string;
 	description: string;
+	url: string;
+	image: string;
+	imageAlt: string;
 	socials: SocialLink[];
 	emotes: Emote[];
 };
@@ -33,6 +36,9 @@ export const site: SiteConfig = {
 	kicker: 'STREAMER • DBD • OLLIE',
 	tagline: "Addicted to DBD and making it everyone's problem",
 	description: 'Official website for nohammy',
+	url: 'https://nohammy.tv',
+	image: '/banner.png',
+	imageAlt: 'nohammy banner',
 
 	socials: [
 		{

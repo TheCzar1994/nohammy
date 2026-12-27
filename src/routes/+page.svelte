@@ -1,25 +1,12 @@
 <script lang="ts">
+	import MetaHead from '#lib/components/MetaHead.svelte';
 	import { site } from '#lib/config/site.ts';
 	import TwitchLive from '#lib/components/TwitchLive.svelte';
 	import Fa from 'svelte-fa';
 	import { faDice, faUpRightFromSquare, faArrowRight } from '@fortawesome/free-solid-svg-icons';
 </script>
 
-<svelte:head>
-	<title>{site.name}</title>
-
-	<meta name="description" content={site.description} />
-
-	<meta property="og:title" content={site.name} />
-	<meta property="og:description" content={site.description} />
-	<meta property="og:type" content="website" />
-	<meta property="og:image" content="/banner.jpeg" />
-
-	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content={site.name} />
-	<meta name="twitter:description" content={site.description} />
-	<meta name="twitter:image" content="/banner.jpeg" />
-</svelte:head>
+<MetaHead />
 
 <main class="landing">
 	<section class="hero">

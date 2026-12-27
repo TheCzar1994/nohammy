@@ -1,4 +1,5 @@
 <script lang="ts">
+	import MetaHead from '#lib/components/MetaHead.svelte';
 	import { browser } from '$app/env';
 	import { onMount } from 'svelte';
 
@@ -210,14 +211,10 @@
 	}
 </script>
 
-<svelte:head>
-	<title>DBD Randomizer | nohammy</title>
-
-	<meta
-		name="description"
-		content="Randomize Dead by Daylight perks from the Survivors and Killers you choose."
-	/>
-</svelte:head>
+<MetaHead
+	title="Dead by Daylight Perk Randomizer"
+	description="Randomize Dead by Daylight perks from the Survivors and Killers you choose."
+/>
 
 <main class="randomizer-page">
 	<div class="page-glow"></div>
