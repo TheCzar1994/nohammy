@@ -2516,7 +2516,7 @@
     "name": "Wake Up!",
     "role": "survivor",
     "character": "Quentin Smith",
-    "description": "Unlocks potential in your Aura-reading ability.\nOnce all Generators are completed, Wake Up! activates:\n• The Auras of the Exit Gate Switches are revealed to you permanently while within 128 metres.\n\n• Your Aura is revealed to all other Survivors within 128 metres while you are opening an Exit Gate.\n\n• Increases your Gate-Opening speed by 8/9/10 % and by an additional #effect for each Survivor still alive in the Trial up to a maximum of 68/69/70 %.",
+    "description": "Unlocks potential in your Aura-reading ability.\nOnce all Generators are completed, Wake Up! activates:\n• The Auras of the Exit Gate Switches are revealed to you permanently while within 128 metres.\n\n• Your Aura is revealed to all other Survivors within 128 metres while you are opening an Exit Gate.\n\n• Increases your Gate-Opening speed by 8/9/10 % and by an additional +20 % for each Survivor still alive in the Trial up to a maximum of 68/69/70 %.",
     "iconUrl": "https://cdn.theczar1994.dev/dbd/perks/wakeUp.png"
   },
   {
